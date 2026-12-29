@@ -1,5 +1,7 @@
 # 机器人互动摄影 · Robot Portrait Agent
 
+[在线作品集](https://1111ww2.github.io/robot-portrait-agent/) · [下载机械臂源码 ZIP · 9 MB](https://github.com/1111ww2/robot-portrait-agent/blob/main/robot-portrait-source.zip?raw=true) · [浏览最新源码](./vision_mvp/src/leica_tracker/)
+
 **作者：邓羽希（chloe）**
 
 将商家吸引路人驻足的需求，做成可观看、可参与、可带走照片的机器人摄影体验。系统以 **Claude 多模态构图 + MediaPipe 本地跟踪 + UR 机械臂反馈控制**，串联邀请、引导、倒计时、拍摄和临时分享。
